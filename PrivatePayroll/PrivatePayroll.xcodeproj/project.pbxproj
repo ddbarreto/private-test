@@ -22,6 +22,7 @@
 		A10000000000000000000032 /* InvestimentosTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000033 /* InvestimentosTabView.swift */; };
 		A10000000000000000000034 /* AppAnimations.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000035 /* AppAnimations.swift */; };
 		A10000000000000000000037 /* NuDSTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000036 /* NuDSTokens.swift */; };
+		A10000000000000000000039 /* PBRDimensionsChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000038 /* PBRDimensionsChartView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -42,6 +43,7 @@
 		A10000000000000000000033 /* InvestimentosTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InvestimentosTabView.swift; sourceTree = "<group>"; };
 		A10000000000000000000035 /* AppAnimations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAnimations.swift; sourceTree = "<group>"; };
 		A10000000000000000000036 /* NuDSTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NuDSTokens.swift; sourceTree = "<group>"; };
+		A10000000000000000000038 /* PBRDimensionsChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PBRDimensionsChartView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -80,6 +82,7 @@
 				A10000000000000000000033 /* InvestimentosTabView.swift */,
 				A10000000000000000000035 /* AppAnimations.swift */,
 				A10000000000000000000036 /* NuDSTokens.swift */,
+				A10000000000000000000038 /* PBRDimensionsChartView.swift */,
 				A10000000000000000000006 /* Assets.xcassets */,
 				A1000000000000000000000C /* Info.plist */,
 			);
@@ -173,6 +176,7 @@
 				A10000000000000000000032 /* InvestimentosTabView.swift in Sources */,
 				A10000000000000000000034 /* AppAnimations.swift in Sources */,
 				A10000000000000000000037 /* NuDSTokens.swift in Sources */,
+				A10000000000000000000039 /* PBRDimensionsChartView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

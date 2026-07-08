@@ -35,6 +35,14 @@ struct ContentView: View {
                     Label("Investimentos", systemImage: "chart.line.uptrend.xyaxis")
                 }
                 .tag(3)
+
+            NavigationStack {
+                PBRDimensionsChartView()
+            }
+            .tabItem {
+                Label("PBR", systemImage: "point.3.connected.trianglepath.dotted")
+            }
+            .tag(4)
         }
         .tint(NuDS.Color.accentPrimary)
         .animation(AppAnimations.spring, value: selectedTab)
